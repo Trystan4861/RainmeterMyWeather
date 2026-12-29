@@ -33,7 +33,7 @@ Los datos meteorológicos y la búsqueda de localidades se obtienen mediante
 
 La ubicación inicial es Londres, Reino Unido, como valor de ejemplo. La
 ubicación y las unidades elegidas se guardan en
-`@Resources/Weather/WeatherLocation.inc`. Para cambiar los valores manualmente,
+`@Resources/WeatherLocation.inc`. Para cambiar los valores manualmente,
 edita ese archivo y refresca la skin.
 
 ## Archivos
@@ -41,7 +41,7 @@ edita ese archivo y refresca la skin.
 - `Weather.ini`: widget principal.
 - `Button/WeatherGear.ini`: botón de configuración.
 - `Config/WeatherConfig.ini`: interfaz de búsqueda y configuración.
-- `@Resources/Weather/`: iconos, imágenes y valores guardados de ubicación.
+- `@Resources/`: iconos, imágenes y valores guardados de ubicación.
 
 ## Licencia
 

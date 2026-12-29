@@ -26,7 +26,7 @@ los extremos equivalentes son 41 °F y 86 °F.
 No hace falta crear una cuenta ni obtener una clave API. Se necesita conexión
 a Internet. El tiempo y la búsqueda de localidades usan Open-Meteo.
 
-La ubicación guardada está en @Resources\Weather\WeatherLocation.inc.
+La ubicación guardada está en @Resources\WeatherLocation.inc.
 
 Si los clics sobre todo el widget no pasan al escritorio, abre Gestionar en
 Rainmeter, selecciona Weather y activa "Click through". El engranaje está en
