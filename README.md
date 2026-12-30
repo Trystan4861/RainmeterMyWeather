@@ -2,7 +2,7 @@
 
 Skin de Rainmeter que muestra el tiempo actual y el pronóstico del día para una
 localidad configurable. Incluye una ventana de configuración para buscar una
-localidad y elegir entre Celsius y Fahrenheit.
+localidad, elegir Celsius o Fahrenheit y cambiar entre inglés y español.
 
 ## Características
 
@@ -11,6 +11,7 @@ localidad y elegir entre Celsius y Fahrenheit.
 - Probabilidad de precipitación y velocidad y dirección del viento.
 - Iconos meteorológicos y color de temperatura gradual.
 - Búsqueda y configuración de la localidad desde el propio widget.
+- Interfaz y descripciones meteorológicas en inglés y español.
 - No requiere una clave API; sí conexión a Internet.
 
 Los datos meteorológicos y la búsqueda de localidades se obtienen mediante
@@ -29,19 +30,19 @@ Los datos meteorológicos y la búsqueda de localidades se obtienen mediante
 2. Escribe una ciudad, localidad o código postal y pulsa **BUSCAR**.
 3. Revisa el resultado. Si hay localidades con el mismo nombre, añade una
    región o país a la búsqueda.
-4. Elige °C o °F y pulsa **GUARDAR UBICACIÓN**.
+4. Elige el idioma y °C o °F; pulsa **GUARDAR UBICACIÓN**.
 
-La ubicación inicial es Londres, Reino Unido, como valor de ejemplo. La
-ubicación y las unidades elegidas se guardan en
-`@Resources/WeatherLocation.inc`. Para cambiar los valores manualmente,
-edita ese archivo y refresca la skin.
+El idioma y la localidad iniciales son inglés y Londres, Reino Unido. Si
+`@Resources/WeatherLocation.inc` no existe, la skin lo crea con Londres,
+Celsius e inglés. Las preferencias se guardan localmente en ese archivo y no
+se incluyen en el repositorio.
 
 ## Archivos
 
 - `Weather.ini`: widget principal.
 - `Button/WeatherGear.ini`: botón de configuración.
 - `Config/WeatherConfig.ini`: interfaz de búsqueda y configuración.
-- `@Resources/`: iconos, imágenes y valores guardados de ubicación.
+- `@Resources/`: iconos, traducciones y valores locales de configuración.
 
 ## Licencia
 
