@@ -490,7 +490,7 @@ function SetUnit(unit)
 		return
 	end
 
-	local symbol = unit == 'celsius' and '\194\176C' or '\194\176F'
+	local symbol = unit == 'celsius' and '\176C' or '\176F'
 	local code = unit == 'celsius' and 0 or 1
 	if not writeSetting('TemperatureUnit', unit)
 		or not writeSetting('TemperatureSymbol', symbol)
