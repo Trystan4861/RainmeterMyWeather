@@ -1,6 +1,12 @@
 # Changelog
 
-[UNRELEASED]
+## [1.1.0] - 2026-12-31
+
+- Added five interchangeable weather themes with a shared set of descriptive icons and previews.
+- Added automatic discovery and selection of themes, with selection persisted in the local settings.
+- Moved identical temperature and wind symbols to shared resources.
+- Enlarged and repositioned the current-weather icon and temperature for better balance.
+- Updated the configuration header branding and spaced the theme selector below the temperature-unit controls.
 
 ## [1.0.0] - 2026-12-30
 
