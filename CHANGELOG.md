@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.1.1] - 2026-12-31
+
+- Display the application version dynamically beside the configuration branding.
+- Improve Unicode branding visibility and spacing in the configuration header.
+
 ## [1.1.0] - 2026-12-31
 
 - Added five interchangeable weather themes with a shared set of descriptive icons and previews.

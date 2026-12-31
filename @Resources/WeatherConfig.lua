@@ -120,6 +120,33 @@ local function getMainConfig()
 	return config
 end
 
+local function getAppVersion()
+	local path = SKIN:MakePathAbsolute('..\\Weather.ini')
+	local file, openError = io.open(path, 'r')
+	if not file then
+		print('Unable to read application version from ' .. path .. ': ' .. tostring(openError))
+		return nil
+	end
+
+	local currentSection
+	for line in file:lines() do
+		local section = line:match('^%s*%[([^%]]+)%]%s*$')
+		if section then
+			currentSection = section
+		elseif currentSection == 'Metadata' then
+			local version = line:match('^%s*Version%s*=%s*(.-)%s*$')
+			if version and version ~= '' then
+				file:close()
+				return version
+			end
+		end
+	end
+	file:close()
+
+	print('Unable to find Version in [Metadata] of ' .. path)
+	return nil
+end
+
 local function setPageControls()
 	local pageCount = math.max(1, math.ceil(#results / pageSize))
 	local first = (currentPage - 1) * pageSize + 1
@@ -333,6 +360,10 @@ function Initialize()
 	themeCount = 0
 	themeNames = {}
 	themeDropdownOpen = false
+	local appVersion = getAppVersion()
+	if appVersion then
+		setText('MeterHeaderVersion', 'v' .. appVersion)
+	end
 	renderSelection()
 	setDropdown(false)
 	styleLanguageOptions()
