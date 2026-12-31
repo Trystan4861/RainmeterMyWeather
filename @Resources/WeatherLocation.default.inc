@@ -6,3 +6,4 @@ TemperatureUnit=celsius
 TemperatureSymbol=°C
 TemperatureUnitCode=0
 Language=en
+WeatherTheme=Tick
